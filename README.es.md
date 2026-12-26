@@ -76,7 +76,7 @@ API local (solo GET):
 
 ```bash
 curl "http://127.0.0.1:8787/v1/read?url=https%3A%2F%2Fpt.wikipedia.org%2Fwiki%2FWeb_scraping"
-curl "http://127.0.0.1:8787/v1/map?url=https%3A%2F%2Finema.club&limit=20"
+curl "http://127.0.0.1:8787/v1/map?url=https%3A%2F%2Farckhe.pro&limit=20"
 curl "http://127.0.0.1:8787/v1/stats"
 ```
 
