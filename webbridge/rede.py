@@ -1,4 +1,4 @@
-"""Leitura direta de URLs públicas (de inematds/pagina-limpa): IP validado e robots.txt a cada destino."""
+"""Leitura direta de URLs públicas (de linnoff88-dev/pagina-limpa): IP validado e robots.txt a cada destino."""
 import http.client
 import ipaddress
 import socket

@@ -1,17 +1,18 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<link rel="icon" href="../../capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="guia-formato" content="2.1">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>WebBridge — tus agentes de IA leen la web por un solo camino</title>
 <meta name="description" content="¿Usas más de un agente de IA? Con WebBridge, la página que uno ya leyó el otro la recibe lista, desde la caché de esta computadora, sin descargarla de nuevo.">
 <meta property="og:title" content="Lo que un agente ya leyó, el otro lo recibe listo">
-<meta property="og:description" content="Un solo camino para que tus agentes de IA lean la web. Gratis en inema.club.">
-<meta property="og:image" content="https://inematds.github.io/webbridge/guia/assets/banner-es.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/webbridge/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/webbridge/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/webbridge/guia/es/">
+<meta property="og:description" content="Un solo camino para que tus agentes de IA lean la web. Gratis en arckhe.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-webbridge/guia/assets/banner-es.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-webbridge/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-webbridge/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-webbridge/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -19,18 +20,18 @@
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
     --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
-    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
-    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    --fill:#6C67BD; --tinta:#0a0a14; --amb-t:#6C67BD; --amb:#6C67BD;
+    --link:#6C67BD; --foco:#6C67BD; --dica:#16161e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#6C67BD;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --amb-t:#1a1a22; --amb:#6C67BD; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309; --azul:#0b63c4;
     --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
     color-scheme:light;
   }
@@ -41,7 +42,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
@@ -55,7 +56,7 @@
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
   .marca .logo{color:var(--amb-t)}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
   .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
   .lang{display:inline-flex;gap:2px}
@@ -68,11 +69,11 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
   .cta{display:flex;flex-wrap:wrap;gap:12px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -241,7 +242,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -319,7 +320,7 @@ h4,h5{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.2;letter-spac
 .p-tit:focus{outline:none}
 .resposta{font-size:clamp(1.15rem,1.9vw,1.35rem);line-height:1.5;max-width:36em;margin:16px 0 34px}
 .resposta b{color:var(--amb-t)}
-body.light .resposta b{background:linear-gradient(transparent 62%,#FACC15 62%)}
+body.light .resposta b{background:linear-gradient(transparent 62%,#6C67BD 62%)}
 .parte h4{font-size:clamp(1.15rem,2.1vw,1.4rem);font-weight:800}
 
 /* o desenho em que a pessoa mexe */
@@ -506,9 +507,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
   <span class="marca">
     <a class="logo" href="#top">🌉 WebBridge</a>
     <span class="sep" aria-hidden="true">|</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://github.com/linnoff88-dev/arckhe-webbridge" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <nav class="menu" aria-label="Secciones"><a href="#quem">Por dónde empezar</a><a href="#passos">Cómo hacerlo</a><a href="#jeitos">Las 3 partes</a><a href="#quanto-custa">Cuánto cuesta</a><a href="#comecar">Consigue el kit</a></nav>
   <span class="lang" aria-label="Idioma"><a href="../">PT</a><a href="../en/">EN</a><a class="on" aria-current="true" href="./">ES</a></span>
@@ -672,19 +671,19 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 </div><figure><img alt="Un mapa de páginas unidas por líneas de luz" height="505" loading="lazy" src="../assets/parte-2.jpg" width="900"></figure></div>
 <div class="scan an an2" data-cena="5" data-ms="900"><div class="ctl"><span>El índice del sitio se convierte en una lista</span><button type="button" data-btn>Pausar</button></div>
 <div class="an-col">
-<div class="an-cx" data-at="1"><p class="lbl">El sitio publica</p><div class="util">sitemap</div><div>el índice de inema.club</div></div>
+<div class="an-cx" data-at="1"><p class="lbl">El sitio publica</p><div class="util">sitemap</div><div>el índice de arckhe</div></div>
 <div class="an-seta" data-at="2" aria-hidden="true">→</div>
 <div class="an-cx"><p class="lbl">El agente recibe, al pedir 3</p>
-<div data-at="3">inema.club/</div>
-<div data-at="4">inema.club/en/</div>
-<div data-at="5">inema.club/es/</div></div>
+<div data-at="3">arckhe/</div>
+<div data-at="4">arckhe/en/</div>
+<div data-at="5">arckhe/es/</div></div>
 </div>
 </div>
 <div class="lab">
 <h4>Cambia el sitio y mira la lista</h4>
 <div class="ops" data-grupo role="group" aria-label="Cómo es el sitio"><button type="button" data-ver="com">Publica un índice</button><button type="button" data-ver="sem">No publica nada</button></div>
 <div aria-live="polite">
-<div class="cx" data-caso="com"><h5>Llega la lista de direcciones</h5><p>En la prueba con inema.club, al pedir 3, llegaron 3 páginas con la fecha de cada una.</p></div>
+<div class="cx" data-caso="com"><h5>Llega la lista de direcciones</h5><p>En la prueba con arckhe, al pedir 3, llegaron 3 páginas con la fecha de cada una.</p></div>
 <div class="cx" data-caso="sem"><h5>Llega el aviso</h5><p><code>Nenhum sitemap ou feed legível.</code> (No hay ningún sitemap o feed legible.)<br>Entonces el agente necesita una dirección que ya conozcas.</p></div>
 </div>
 </div>
@@ -763,7 +762,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <h2>Tres preguntas antes de confiar</h2>
 <div class="questao">
 <h3 class="q-tit"><span>1</span>¿Qué le falta por hacer?</h3>
-<p class="sub">La idea completa, escrita en la <a href="https://github.com/inematds/webbridge/blob/main/docs/INEMA_Alternativas_ao_Firecrawl.pdf" target="_blank" rel="noopener">propuesta INEMA WebBridge</a>, tiene siete formas de recopilar, de la más simple a la más cara. La versión 1.0 se queda en las primeras.</p>
+<p class="sub">La idea completa, escrita en la <a href="https://github.com/linnoff88-dev/arckhe-webbridge/blob/main/docs/INEMA_Alternativas_ao_Firecrawl.pdf" target="_blank" rel="noopener">propuesta ARCKHÉ AI WebBridge</a>, tiene siete formas de recopilar, de la más simple a la más cara. La versión 1.0 se queda en las primeras.</p>
 <figure class="q-img" style="max-width:720px;margin:18px 0"><img alt="Un puente con un tramo listo y el resto apenas dibujado" height="505" loading="lazy" src="../assets/q-ainda.jpg" width="900"></figure>
 <div class="tabela-wrap"><table class="tabela empilha"><thead><tr><th>En la propuesta</th><th>Para qué serviría</th><th>En la versión 1.0</th></tr></thead><tbody>
 <tr><th>1 · Caché local</th><td data-c="Para qué serviría">reutilizar lo que ya se leyó</td><td data-c="En la versión 1.0">ya lo hace</td></tr>
@@ -886,13 +885,13 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <button class="btn" id="copiar" type="button">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copiar la instrucción</span></button>
 </div>
-<pre id="pedidoTxt">Lee el repositorio https://github.com/inematds/webbridge (el README y el código en webbridge/). Explícame en lenguaje sencillo qué hace WebBridge y qué todavía no hace. No instales ni cambies nada antes de que yo diga que sí. Cuando diga que sí: descarga el kit en una carpeta mía, instálalo en un entorno separado, ejecuta las pruebas y muéstrame que pasaron. Después dime cómo registrar WebBridge como servidor MCP en cada agente que uso y cambia la configuración solo si digo que sí. Para comprobarlo, lee la misma página dos veces y muéstrame que la segunda vino de la caché.</pre>
+<pre id="pedidoTxt">Lee el repositorio https://github.com/linnoff88-dev/arckhe-webbridge (el README y el código en webbridge/). Explícame en lenguaje sencillo qué hace WebBridge y qué todavía no hace. No instales ni cambies nada antes de que yo diga que sí. Cuando diga que sí: descarga el kit en una carpeta mía, instálalo en un entorno separado, ejecuta las pruebas y muéstrame que pasaron. Después dime cómo registrar WebBridge como servidor MCP en cada agente que uso y cambia la configuración solo si digo que sí. Para comprobarlo, lee la misma página dos veces y muéstrame que la segunda vino de la caché.</pre>
 </div>
 <span aria-live="polite" class="vh" id="aviso" role="status"></span>
 <div class="cartoes3">
 <div class="bloco"><h3>¿Solo quieres entender, sin instalar?</h3><p class="mut">Prueba los ejemplos de las <a href="#jeitos">3 partes</a>. No hay una versión para usar por internet.</p></div>
-<div class="bloco"><h3>¿Dónde se descarga?</h3><p class="mut">No hay instalador. El repositorio es <a href="https://github.com/inematds/webbridge" target="_blank" rel="noopener">github.com/inematds/webbridge</a>.</p></div>
-<div class="bloco"><h3>¿Tienes perfil técnico?</h3><p class="mut">Los comandos y los archivos están en el <a href="https://github.com/inematds/webbridge/blob/main/README.es.md" target="_blank" rel="noopener">README</a>. Para armarlo desde cero, mira el <a href="https://github.com/inematds/webbridge/blob/main/PLAYBOOK.es.md" target="_blank" rel="noopener">playbook</a>.</p></div>
+<div class="bloco"><h3>¿Dónde se descarga?</h3><p class="mut">No hay instalador. El repositorio es <a href="https://github.com/linnoff88-dev/arckhe-webbridge" target="_blank" rel="noopener">github.com/linnoff88-dev/arckhe-webbridge</a>.</p></div>
+<div class="bloco"><h3>¿Tienes perfil técnico?</h3><p class="mut">Los comandos y los archivos están en el <a href="https://github.com/linnoff88-dev/arckhe-webbridge/blob/main/README.es.md" target="_blank" rel="noopener">README</a>. Para armarlo desde cero, mira el <a href="https://github.com/linnoff88-dev/arckhe-webbridge/blob/main/PLAYBOOK.es.md" target="_blank" rel="noopener">playbook</a>.</p></div>
 </div>
 </div></div></section>
 
@@ -943,7 +942,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <details><summary>¿Busca en internet por mí?</summary><p>Todavía no. Lee la dirección que le des y enumera las páginas de un sitio.</p></details>
 <details><summary>¿Funciona con mi agente?</summary><p>Cualquier agente que acepte MCP puede conectarse. El funcionamiento dentro de cada uno aún no se ha probado.</p></details>
 <details><summary>¿Los agentes de otra computadora aprovechan la caché?</summary><p>No. La caché es de una sola computadora y de un solo usuario.</p></details>
-<details><summary>¿De dónde salió el proyecto?</summary><p>De la propuesta INEMA WebBridge. El lector con protección de red vino de otro proyecto de INEMA, <a href="https://github.com/inematds/pagina-limpa" target="_blank" rel="noopener">pagina-limpa</a>.</p></details>
+<details><summary>¿De dónde salió el proyecto?</summary><p>De la propuesta ARCKHÉ AI WebBridge. El lector con protección de red vino de otro proyecto de ARCKHÉ AI, <a href="https://github.com/linnoff88-dev/arckhe-pagina-limpa" target="_blank" rel="noopener">pagina-limpa</a>.</p></details>
 </div>
 </div></div></section>
 
@@ -955,18 +954,18 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 
 <section class="fecho"><div class="wrap">
 <h2>¿Cuántas veces tus agentes ya descargaron la misma página?</h2>
-<p>El kit WebBridge es gratis en inema.club, directo en internet.</p>
+<p>El kit WebBridge es gratis en arckhe, directo en internet.</p>
 <div class="cta"><a class="btn" href="#comecar">Copiar la instrucción y empezar</a></div>
-<p class="tresv"><a href="https://github.com/inematds/webbridge/blob/main/PLAYBOOK.es.md">Crear desde cero (playbook)</a> <a href="https://github.com/inematds/webbridge">El kit en GitHub</a></p>
+<p class="tresv"><a href="https://github.com/linnoff88-dev/arckhe-webbridge/blob/main/PLAYBOOK.es.md">Crear desde cero (playbook)</a> <a href="https://github.com/linnoff88-dev/arckhe-webbridge">El kit en GitHub</a></p>
 </div></section>
 
 </main>
 
 <footer><div class="wrap">
   <nav aria-label="Pie de página">
-    <span>WebBridge · kit de INEMA</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/webbridge" target="_blank" rel="noopener">GitHub</a>
+    <span>WebBridge · kit de ARCKHÉ AI</span>
+    <a class="arckhe" href="https://github.com/linnoff88-dev/arckhe-webbridge" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-webbridge" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Tema claro</button>
 </div></footer>

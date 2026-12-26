@@ -1,6 +1,6 @@
 # WebBridge
 
-[![WebBridge: un único camino para que tus agentes lean la web](guia/assets/banner-es.jpg)](https://inematds.github.io/webbridge/guia/es/)
+[![WebBridge: un único camino para que tus agentes lean la web](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-webbridge/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -13,14 +13,14 @@ no abre el navegador. Necesita Python 3.10 o más reciente.
 
 ## 📖 Guía de uso
 
-Guía completa, sin nada técnico: **https://inematds.github.io/webbridge/guia/es/**
+Guía completa, sin nada técnico: **https://linnoff88-dev.github.io/arckhe-webbridge/guia/es/**
 
 Construir desde cero: [PLAYBOOK.es.md](PLAYBOOK.es.md)
 
 ## Pídeselo a tu IA
 
 ```text
-Lee el repositorio https://github.com/inematds/webbridge (el README y el código en webbridge/). Explícame en lenguaje
+Lee el repositorio https://github.com/linnoff88-dev/arckhe-webbridge (el README y el código en webbridge/). Explícame en lenguaje
 sencillo qué hace WebBridge y qué todavía no hace. No instales ni cambies nada antes de que yo diga que sí. Con mi sí: descarga
 el kit en una carpeta mía, instálalo en un entorno separado, ejecuta las pruebas y muéstrame que pasaron. Después dime cómo
 registrar WebBridge como servidor MCP en cada agente que uso y solo cambia la configuración si digo que sí. Para comprobarlo,
@@ -52,7 +52,7 @@ Este kit sirve para que tus agentes lean la web por un único camino y aproveche
 Requisitos previos: Python 3.10+, [uv](https://docs.astral.sh/uv/) y git. Probado en Linux con Python 3.13.
 
 ```bash
-git clone https://github.com/inematds/webbridge
+git clone https://github.com/linnoff88-dev/arckhe-webbridge
 cd webbridge
 uv venv .venv && uv pip install -p .venv -e .
 .venv/bin/python -m unittest discover -s tests     # debe terminar con OK
@@ -66,7 +66,7 @@ El comando queda en `.venv/bin/webbridge`. Activa el entorno (`source .venv/bin/
 webbridge read https://pt.wikipedia.org/wiki/Web_scraping          # Markdown de la página
 webbridge read https://pt.wikipedia.org/wiki/Web_scraping --json   # con "cache", "idade_s", "duplicate_of"
 webbridge read <URL> --max-age 0                                    # ignora la caché y descarga de nuevo
-webbridge map https://inema.club --limit 20                         # páginas del sitemap o feed
+webbridge map https://arckhe --limit 20                         # páginas del sitemap o feed
 webbridge stats                                                     # lecturas por método
 webbridge serve --port 8787                                         # API en 127.0.0.1
 webbridge mcp                                                       # servidor MCP por stdio
@@ -109,7 +109,7 @@ dentro** de Claude Code, de Codex ni de otro agente en ejecución.
 
 ### Por dentro
 
-- La caché queda en `~/.local/share/webbridge/cache.db` (cambia la carpeta con `WEBBRIDGE_HOME`). Vale 1 hora por defecto.
+- La caché queda en `~/.local/share/arckhe-webbridge/cache.db` (cambia la carpeta con `WEBBRIDGE_HOME`). Vale 1 hora por defecto.
 - La clave de la caché ignora el fragmento (`#...`), el puerto predeterminado y los parámetros de rastreo (`utm_*`, `fbclid`, `gclid`).
 - Solo URL públicas HTTP(S), en los puertos 80 y 443, sin usuario ni contraseña. La red privada se rechaza en cada redirección.
 - Límite de 4 MB por respuesta y de 20 segundos por descarga. Solo HTML en la lectura: PDF y otros archivos se rechazan.
@@ -124,7 +124,7 @@ dentro** de Claude Code, de Codex ni de otro agente en ejecución.
 
 | # | Paso | Comando | Quién |
 |---|---|---|---|
-| 1 | Descargar el kit | `git clone https://github.com/inematds/webbridge` | 🧠 tú y la IA |
+| 1 | Descargar el kit | `git clone https://github.com/linnoff88-dev/arckhe-webbridge` | 🧠 tú y la IA |
 | 2 | Instalar | `uv venv .venv && uv pip install -p .venv -e .` | 🧠 tú y la IA |
 | 3 | Probar | `.venv/bin/python -m unittest discover -s tests` | 🧠 tú y la IA |
 | 4 | Registrar en cada agente | `claude mcp add ...` / `codex mcp add ...` | 🧠 tú y la IA |
@@ -136,5 +136,5 @@ No hay temporizador ni servicio permanente: el agente abre `webbridge mcp` cuand
 
 ## De dónde viene
 
-Propuesta "INEMA WebBridge" (25/12/2026), en [docs/](docs/INEMA_Alternativas_ao_Firecrawl.pdf). El lector con protección de red
-viene de [pagina-limpa](https://github.com/inematds/pagina-limpa).
+Propuesta "ARCKHÉ AI WebBridge" (25/12/2026), en [docs/](docs/INEMA_Alternativas_ao_Firecrawl.pdf). El lector con protección de red
+viene de [pagina-limpa](https://github.com/linnoff88-dev/pagina-limpa).
